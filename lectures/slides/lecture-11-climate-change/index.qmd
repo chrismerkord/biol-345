@@ -1,0 +1,255 @@
+---
+title: "Climate Change"
+subtitle: "Lecture 11"
+description: How nutrients cycle within ecosystems
+date: 2026-11-30
+author: Chris Merkord
+image: https://simbioactivelearning.com/simutext-shared-assets/shared-assets/images/modules/cch/IMGR_S0_SUMMARY.svg
+sort: 11
+---
+
+## Why is temperature critical?
+
+::::: columns
+::: {.column width="50%"}
+- Temperature affects enzyme activity and metabolism.
+- These processes influence growth, movement, and reproduction.
+- For [ectotherms]{.keyword}, body temperature depends strongly on the environment.
+- Example:
+  - Oxygen consumption is a measure of metabolic rate: the more oxygen the fish use per hour, the faster their metabolism.
+  - Zebrafish moved from 28 °C to 18 °C used about half as much oxygen as fish kept at 28 °C after 1 hour, and about one-sixth as much after 24 hours.
+:::
+
+::: {.column width="50%"}
+![Adult zebrafish consumed less oxygen after transfer to colder water. Tseng et al. (2014), Fig. 1A.](images/clipboard-2980685485.png){width="326"}
+:::
+:::::
+
+## Temperature affects population growth
+
+::::: columns
+::: {.column width="50%"}
+- [Intrinsic growth rate]{.keyword} ($r$) is the per capita rate of population change under favorable resource conditions.
+- SimUText ladybugs: rear populations at six temperatures and estimate $r$ at each.
+- $r > 0$: grows. $r = 0$: stable. $r < 0$: declines.
+- Example: population growth rate of Paramecium caudatum, a single-celled freshwater organism, changes with temperature
+  - Each point shows the average population growth rate measured at that temperature. The lines show the fitted curves.
+  - Populations grew fastest at intermediate temperatures. Growth dropped sharply at the hottest temperatures.
+:::
+
+::: {.column width="50%"}
+![Population growth in three northern European clones of Paramecium caudatum peaked at intermediate temperatures and declined sharply at higher temperatures. Points show mean growth rates at each tested temperature, and lines show fitted curves. Adapted from Krenek et al. (2012), Fig. 3A.](images/clipboard-1596606546.png){width="237"}
+:::
+:::::
+
+## Performance often peaks at an intermediate temperature
+
+::::: columns
+::: {.column width="50%"}
+- A [thermal performance curve]{.keyword} shows how a trait or rate varies with temperature.
+- [Thermal optimum]{.keyword} ($T_{opt}$): temperature of peak performance.
+- For population growth, $T_{min}$ and $T_{max}$ bound the [tolerance range]{.keyword} where $r \geq 0$.
+- Performance often falls steeply above the optimum.
+:::
+
+::: {.column width="50%"}
+![Source: SimBio](https://simbioactivelearning.com/simutext-shared-assets/shared-assets/images/modules/cch/IMGR_S0_SUMMARY.svg){width="80%"}
+:::
+:::::
+
+## Species richness generally increases toward the tropics
+
+::::: columns
+::: {.column width="50%"}
+- [Species richness]{.keyword} is the number of species in an area.
+- [Latitudinal diversity gradient]{.keyword}: many groups have more species near the equator and fewer toward the poles.
+- Temperature, precipitation, habitat, and evolutionary history can all contribute. [Global bird study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2189561/)
+:::
+
+::: {.column width="50%"}
+![Global maps of species richness at three sampling resolutions. Davies et al. 2007](images/clipboard-987745161.png)
+:::
+:::::
+
+## Bird richness changes with elevation
+
+::::: columns
+::: {.column width="50%"}
+- Species richness often peaks at middle elevations
+- Temperature and forest structure both change upslope.
+- How could you distinguish their effects?
+
+![](images/clipboard-632977875.png)
+
+Birds. Himalayas. Acharya et al. 2011
+:::
+
+::: {.column width="50%"}
+![](images/clipboard-4020622123.png)
+
+Ant diversity along elevational gradients in the European Alps. Schifani et al. 2024.
+:::
+:::::
+
+## What do measured performance curves show?
+
+::::: columns
+::: {.column width="50%"}
+- Fruit flies: adult thorax length peaked near 21 °C rearing temperature. [SimUText curve](https://simbioactivelearning.com/cch-content-module-4.2/assets/images/FIGR_PRELUDE_ORGANISM_2.svg)
+- Eastern fence lizards: enzyme activity peaked near 35 °C and dropped sharply above it. [SimUText curve](https://simbioactivelearning.com/cch-content-module-4.2/assets/images/FIGR_PRELUDE_ENZYMES_2.svg)
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Climate change can affect every level of ecology
+
+::::: columns
+::: {.column width="50%"}
+- Individuals: growth, survival, and reproduction
+- Populations: changes in abundance or growth rate
+- Geographic ranges: shifts in where populations persist
+- Communities: changes in species composition and interactions
+- Ecosystems: changes in productivity and nutrient cycling
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## How can we detect climate change?
+
+::::: columns
+::: {.column width="50%"}
+- Choose a measurable [indicator]{.keyword} and compile a record spanning decades.
+- Compare conditions over time to estimate the direction and rate of change.
+- Look for agreement across places and among indicators.
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Weather describes conditions. Climate describes patterns.
+
+::::: columns
+::: {.column width="50%"}
+- [Weather]{.keyword}: short-term atmospheric conditions.
+- [Climate]{.keyword}: long-term patterns in weather, including averages, variability, and extremes.
+- Moorhead: today’s low vs. the frequency of below-zero nights over 30 years.
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Anomalies measure departures from a baseline
+
+::::: columns
+::: {.column width="50%"}
+- [Anomaly]{.keyword} = observed value − reference average.
+- If July averages 22 °C and this July was 24 °C, the anomaly is +2 °C.
+- Using a local baseline lets us compare departures across sites.
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Trends are easier to detect when the signal stands out
+
+::::: columns
+::: {.column width="50%"}
+- [Signal]{.keyword}: the underlying trend. [Noise]{.keyword}: fluctuations around it, including year-to-year variability.
+- A steeper trend or less noise makes the trend easier to detect.
+- Longer records help distinguish trends from short-term swings.
+- Careful measurements and averaging across sites can reduce noise.
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Atmosphere
+
+::::: columns
+::: {.column width="50%"}
+- [Atmosphere]{.keyword}: the gases surrounding Earth.
+- Mean surface air temperature and daily highs and lows
+- Temperature at different heights
+- Wind speeds and circulation patterns
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Biosphere
+
+::::: columns
+::: {.column width="50%"}
+- [Biosphere]{.keyword}: Earth’s living organisms.
+- Length of the growing season and [phenology]{.keyword} (timing of events such as flowering or migration)
+- Species ranges, population sizes, and extinctions
+- Changes in carbon uptake and storage
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Cryosphere
+
+::::: columns
+::: {.column width="50%"}
+- [Cryosphere]{.keyword}: Earth’s frozen water.
+- Glacier and ice-sheet mass or volume
+- Extent of snow cover, sea ice, and permafrost
+- Regional example: lake ice duration
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Hydrosphere
+
+::::: columns
+::: {.column width="50%"}
+- [Hydrosphere]{.keyword}: Earth’s liquid water.
+- Ocean heat content, sea surface temperature, and sea level
+- Annual precipitation and drought severity
+- Storm frequency and intensity
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Lithosphere
+
+::::: columns
+::: {.column width="50%"}
+- [Lithosphere]{.keyword}: Earth’s rigid outer layer.
+- Subsurface ground temperature
+- Cave deposits: isotope ratios and annual band widths as [proxies]{.keyword} (indirect records) of past conditions.
+:::
+
+::: {.column width="50%"}
+:::
+:::::
+
+## Find evidence of climate change close to home
+
+::::: columns
+::: {.column width="50%"}
+- Form groups of three and choose one of the five climate components.
+- Find a graph of observed data spanning decades in Minnesota or North Dakota. Start with [Minnesota DNR](https://www.dnr.state.mn.us/climate/climate_change_info/climate-trends.html) or [NOAA Climate at a Glance](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/).
+- Post one graph image and its source link in the class’s online sharing space.
+- In one sentence, name the indicator, location, and years, and say whether the graph shows a clear trend.
+:::
+
+::: {.column width="50%"}
+:::
+:::::
