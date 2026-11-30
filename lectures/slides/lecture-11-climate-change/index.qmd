@@ -154,7 +154,7 @@ Ant diversity along elevational gradients in the European Alps. Schifani et al. 
 :::
 
 ::: {.column width="50%"}
-![](images/clipboard-728705823.png)
+![This July averaged 24 °C, which is 2 °C above the July baseline of 22 °C.](images/clipboard-728705823.png){fig-alt="A point at 24 °C sits above a dashed baseline at 22 °C. A double-headed arrow between them marks the +2 °C anomaly."}
 :::
 :::::
 
@@ -169,7 +169,7 @@ Ant diversity along elevational gradients in the European Alps. Schifani et al. 
 :::
 
 ::: {.column width="50%"}
-![](images/clipboard-2113855681.png)
+![The same simulated warming trend is easier to detect when temperatures vary less from year to year. Both panels use the same axes.](images/clipboard-2113855681.png){fig-alt="Two plots show annual temperature anomalies over 40 years, with the same rising dashed trend line in each. The annual values stay close to the trend in the top plot and swing farther above and below it in the bottom plot."}
 :::
 :::::
 
