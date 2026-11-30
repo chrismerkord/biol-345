@@ -154,6 +154,7 @@ Ant diversity along elevational gradients in the European Alps. Schifani et al. 
 :::
 
 ::: {.column width="50%"}
+![](images/clipboard-728705823.png)
 :::
 :::::
 
@@ -168,6 +169,7 @@ Ant diversity along elevational gradients in the European Alps. Schifani et al. 
 :::
 
 ::: {.column width="50%"}
+![](images/clipboard-2113855681.png)
 :::
 :::::
 
