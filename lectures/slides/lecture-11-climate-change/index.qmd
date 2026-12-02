@@ -173,72 +173,113 @@ Ant diversity along elevational gradients in the European Alps. Schifani et al. 
 :::
 :::::
 
-## Atmosphere
+# Evidence of Climate Change
+
+## What would we measure?
 
 ::::: columns
-::: {.column width="50%"}
-- [Atmosphere]{.keyword}: the gases surrounding Earth.
-- Mean surface air temperature and daily highs and lows
-- Temperature at different heights
-- Wind speeds and circulation patterns
+::: {.column width="60%"}
+- What we measure depends on which part of Earth’s climate system we’re studying.
+  - [Atmosphere]{.keyword} (air)
+  - [Biosphere]{.keyword} (living things)
+  - [Cryosphere]{.keyword} (snow, ice, and frozen ground)
+  - [Hydrosphere]{.keyword} (liquid water)
+  - [Lithosphere]{.keyword} (land and rock)
+- For each component, we will ask **what could we measure, and how might it change as the climate warms?**
+- Then, in pairs, you’ll compare one prediction with a graph from Minnesota or North Dakota.
 :::
 
-::: {.column width="50%"}
+::: {.column width="40%"}
+![Five interacting components of Earth’s climate system illustrated in a single landscape.](images/earth-components.png){fig-alt="A stream flows through a conifer forest into a partly frozen lake, where a common loon swims in open water. Labels identify the sky as the atmosphere, the forest as the biosphere, the lake ice as the cryosphere, the open water as the hydrosphere, and the exposed granite as the lithosphere."}
 :::
 :::::
 
-## Biosphere
+## [Atmosphere]{.keyword} — the gases surrounding Earth
 
 ::::: columns
-::: {.column width="50%"}
-- [Biosphere]{.keyword}: Earth’s living organisms.
-- Length of the growing season and [phenology]{.keyword} (timing of events such as flowering or migration)
-- Species ranges, population sizes, and extinctions
-- Changes in carbon uptake and storage
+::: {.column .incremental width="50%"}
+Indices
+
+- Average air temperature near Earth’s surface
+- Extreme high and low temperatures near Earth’s surface
+- Temperature at different heights in the atmosphere
+- Wind speed
+- Atmospheric circulation patterns
 :::
 
 ::: {.column width="50%"}
+![A thunderstorm shelf cloud near Hoyt Lakes, Minnesota. Photo by [Bill Boutwell / NOAA](https://commons.wikimedia.org/wiki/File:NOAAshelfcloud.jpg), public domain.](https://upload.wikimedia.org/wikipedia/commons/c/cc/NOAAshelfcloud.jpg){width="100%" fig-alt="A broad, low shelf cloud stretches across the sky as a thunderstorm approaches."}
 :::
 :::::
 
-## Cryosphere
+## [Biosphere]{.keyword} — Earth’s living organisms
 
 ::::: columns
-::: {.column width="50%"}
-- [Cryosphere]{.keyword}: Earth’s frozen water.
-- Glacier and ice-sheet mass or volume
-- Extent of snow cover, sea ice, and permafrost
-- Regional example: lake ice duration
+::: {.column .incremental width="50%"}
+Indices
+
+- Length of the growing season
+- Species ranges and population sizes
+- Phenology (timing of events such as flowering and migration)
+- Species extinctions
+- Changes in the carbon cycle
 :::
 
 ::: {.column width="50%"}
+
+![Forest along Sea Gull Lake in northern Minnesota. Photo by [Tony Webster](https://commons.wikimedia.org/wiki/File:Camping_on_the_Cliffs_-_Sea_Gull_Lake_-_Trails_End_Campground_-_Minnesota_(52727258986).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).](https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Camping_on_the_Cliffs_-_Sea_Gull_Lake_-_Trails_End_Campground_-_Minnesota_%2852727258986%29.jpg/960px-Camping_on_the_Cliffs_-_Sea_Gull_Lake_-_Trails_End_Campground_-_Minnesota_%2852727258986%29.jpg){width="100%" fig-alt="Trees grow along the rocky shore of Sea Gull Lake in the Boundary Waters."}
 :::
 :::::
 
-## Hydrosphere
+## [Cryosphere]{.keyword} — Earth’s snow, ice, and frozen ground
 
 ::::: columns
+::: {.column .incremental width="50%"}
+Indices
+
+- Mass or volume of glaciers and ice sheets
+- Extent of snow cover
+- Extent of sea ice
+- Extent of permafrost
+:::
+
 ::: {.column width="50%"}
-- [Hydrosphere]{.keyword}: Earth’s liquid water.
-- Ocean heat content, sea surface temperature, and sea level
-- Annual precipitation and drought severity
+![Shoreline ice on Lake Superior at Grand Marais, Minnesota. Photo by [Lance Cheung / USDA Forest Service](https://commons.wikimedia.org/wiki/File:20180227-FS-LSC-0025_(42255898311).jpg), public domain.](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/20180227-FS-LSC-0025_%2842255898311%29.jpg/960px-20180227-FS-LSC-0025_%2842255898311%29.jpg){width="100%" fig-alt="Ice covers part of Lake Superior along the shoreline at Grand Marais."}
+:::
+:::::
+
+## [Hydrosphere]{.keyword} — Earth’s liquid water
+
+::::: columns
+::: {.column .incremental width="50%"}
+Indices
+
+- Ocean heat content
+- Sea surface temperature
+- Sea level
+- Total annual precipitation
+- Drought severity
 - Storm frequency and intensity
 :::
 
 ::: {.column width="50%"}
+![Lake Superior along Minnesota’s North Shore. Photo by [Northfielder](https://commons.wikimedia.org/wiki/File:Clear_water_of_Lake_Superior_(29994593331).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).](https://upload.wikimedia.org/wikipedia/commons/e/e3/Clear_water_of_Lake_Superior_%2829994593331%29.jpg){width="100%" fig-alt="Rocks are visible beneath the clear shallows of Lake Superior, with open water extending to the horizon."}
 :::
 :::::
 
-## Lithosphere
+## [Lithosphere]{.keyword} — Earth’s rocky outer layer
 
 ::::: columns
-::: {.column width="50%"}
-- [Lithosphere]{.keyword}: Earth’s rigid outer layer.
-- Subsurface ground temperature
-- Cave deposits: isotope ratios and annual band widths as [proxies]{.keyword} (indirect records) of past conditions.
+::: {.column .incremental width="50%"}
+Indices
+
+- Ground temperature below the surface
+- Isotope ratios in stalactites and stalagmites
+- Width of annual growth bands in stalactites and stalagmites
 :::
 
 ::: {.column width="50%"}
+![Exposed bedrock along the St. Louis River at Jay Cooke State Park, Minnesota. Photo by [Joe Passe](https://commons.wikimedia.org/wiki/File:St._Louis_River.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).](https://upload.wikimedia.org/wikipedia/commons/9/9e/St._Louis_River.jpg){width="100%" fig-alt="The St. Louis River flows between exposed rock ledges at Jay Cooke State Park."}
 :::
 :::::
 
@@ -246,12 +287,16 @@ Ant diversity along elevational gradients in the European Alps. Schifani et al. 
 
 ::::: columns
 ::: {.column width="50%"}
-- Form groups of three and choose one of the five climate components.
-- Find a graph of observed data spanning decades in Minnesota or North Dakota. Start with [Minnesota DNR](https://www.dnr.state.mn.us/climate/climate_change_info/climate-trends.html) or [NOAA Climate at a Glance](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/).
-- Post one graph image and its source link in the class’s online sharing space.
-- In one sentence, name the indicator, location, and years, and say whether the graph shows a clear trend.
+1.  **Name your index.** Write its name on the worksheet.
+
+2.  **Make a prediction.** Before looking up the graph, write what pattern you expect to see and why.
+
+3.  **Find and sketch the graph.** Record the source name, label both axes, and include units if shown.
+
+4.  **Share the graph you found.** Use your laptop to cast it to one of the classroom screens. If you can’t cast it, email it to me.
 :::
 
 ::: {.column width="50%"}
+![](images/clipboard-215381455.png){width="464"}
 :::
 :::::
